@@ -1,0 +1,315 @@
+<!doctype html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Un mundo sin pobreza — Proyecto 2025</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f6f7fb; --card:#ffffff; --accent:#2b8aef; --muted:#6b7280; --glass: rgba(255,255,255,0.6);
+      --radius:14px; --maxw:1000px;
+
+      /* NUEVOS COLORES FRÍOS */
+      --bg1:#4b0e1f;     /* vino oscuro */
+      --bg2:#e5e5e7;     /* gris claro */
+      --accent-vino:#6d0f2c;  /* vino/acento frío */
+    }
+    *{box-sizing:border-box}
+    body{font-family:'Inter',system-ui,Arial; margin:0; background:linear-gradient(180deg,var(--bg1) 0%,var(--bg2) 100%); color:#0f172a}
+    .container{max-width:var(--maxw); margin:36px auto; padding:24px}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent-vino),#b93d59);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;box-shadow:0 6px 18px rgba(123,18,48,0.18)}
+    h1{margin:0;font-size:20px}
+    p.lead{color:var(--muted);margin-top:6px}
+    nav{margin-left:auto}
+    nav button{background:transparent;border:1px solid rgba(15,23,42,0.06);padding:8px 12px;border-radius:10px;margin-left:8px;cursor:pointer}.hero{display:flex;gap:20px;align-items:center;padding:18px;background:var(--card);border-radius:18px;box-shadow:0 6px 20px rgba(12,17,35,0.06)}
+.hero .left{flex:1}
+.hero h2{margin:0 0 8px 0}
+.hero p{margin:0;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:20px}
+@media(min-width:860px){.grid{grid-template-columns:1fr 320px}}
+
+.card{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(12,17,35,0.04)}
+.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pill{background:var(--glass);padding:6px 10px;border-radius:999px;font-weight:600}
+h3{margin:8px 0}
+.editable{outline:none}
+
+.actions{display:flex;gap:8px;margin-top:12px}
+.btn{background:var(--accent-vino);color:white;padding:10px 12px;border-radius:10px;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent-vino);border:1px solid rgba(123,18,48,0.18)}
+
+ul{margin:8px 0 0 18px;color:var(--muted)}
+.meta{font-size:13px;color:var(--muted);margin-top:10px}
+footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}
+
+/* small help box */
+.help{font-size:13px;color:var(--muted);margin-top:10px}
+
+/* download note */
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+     
+      <div>
+        <h1 contenteditable="true" class="editable lang" id="site-title"
+            data-es="Un mundo sin pobreza"
+            data-en="A world without poverty">Un mundo sin pobreza</h1>
+        <p class="lead editable lang" contenteditable="true" id="subtitle"
+           data-es="Plan práctico, editable y orientado a la comunidad para reducir la pobreza localmente en 2025."
+           data-en="Practical, editable and community-oriented plan to reduce local poverty in 2025.">Plan práctico, editable y orientado a la comunidad para reducir la pobreza localmente en 2025.</p>
+      </div>
+
+      <nav>
+        <button class="btn ghost" id="print" data-es="Imprimir" data-en="Print">Imprimir</button>
+        <!-- botón de idioma agregado -->
+        <button id="lang-btn">EN</button>
+      </nav>
+    </header><div class="hero">
+  <div class="left">
+    <h2 contenteditable="true" class="editable lang" id="hero-title"
+        data-es="Nuestra misión: ofrecer soluciones locales, medibles y sostenibles"
+        data-en="Our mission: offer local, measurable and sustainable solutions">Nuestra misión: ofrecer soluciones locales, medibles y sostenibles</h2>
+    <p contenteditable="true" class="editable lang" id="hero-desc"
+       data-es="Este documento desglosa cinco áreas clave que la comunidad y las organizaciones pueden priorizar en 2025: empleo e ingresos, vivienda, salud y nutrición, educación y acceso digital, y protección social con economía sostenible. Cada sección incluye objetivos, acciones concretas, indicadores y roles comunitarios."
+       data-en="This document breaks down five key areas that the community and organizations can prioritize in 2025: employment and incomes, housing, health and nutrition, education and digital access, and social protection with a sustainable economy. Each section includes objectives, concrete actions, indicators and community roles.">Este documento desglosa cinco áreas clave que la comunidad y las organizaciones pueden priorizar en 2025: empleo e ingresos, vivienda, salud y nutrición, educación y acceso digital, y protección social con economía sostenible. Cada sección incluye objetivos, acciones concretas, indicadores y roles comunitarios.</p>
+    <div class="actions">
+
+      <button class="btn ghost" id="print-hero" data-es="Imprimir" data-en="Print">Imprimir</button>
+    </div>
+  </div>
+  
+</div>
+
+<div class="grid">
+  <main>
+    <!-- SECTION 1 -->
+    <section class="card" id="p1">
+      <div class="section-title">
+        <div style="display:flex;align-items:center;gap:12px">
+          <div class="pill">1</div>
+          <h3 contenteditable="true" class="editable lang"
+              data-es="Empleo decente y generación de ingresos"
+              data-en="Decent employment and income generation">Empleo decente y generación de ingresos</h3>
+        </div>
+        <div class="meta lang" data-es="Objetivo: aumentar empleos formales y oportunidades de autoempleo." data-en="Objective: increase formal jobs and self-employment opportunities.">Objetivo: aumentar empleos formales y oportunidades de autoempleo.</div>
+      </div>
+      <div>
+        <p contenteditable="true" class="editable lang"
+           data-es="Descripción: Favorecer la creación de empleos locales y el fortalecimiento de microempresas. Priorizar sectores con demanda actual: agricultura de valor agregado, construcción sostenible, economía circular y servicios digitales locales."
+           data-en="Description: Favor the creation of local jobs and the strengthening of microenterprises. Prioritize sectors with current demand: value-added agriculture, sustainable construction, circular economy and local digital services.">Descripción: Favorecer la creación de empleos locales y el fortalecimiento de microempresas. Priorizar sectores con demanda actual: agricultura de valor agregado, construcción sostenible, economía circular y servicios digitales locales.</p>
+        <h4 class="lang" data-es="Acciones concretas" data-en="Concrete actions">Acciones concretas</h4>
+        <ul>
+          <li contenteditable="true" class="editable lang" data-es="Mapeo de habilidades y demanda laboral a nivel municipal para emparejar oferta y demanda." data-en="Skill and labor demand mapping at the municipal level to match supply and demand.">Mapeo de habilidades y demanda laboral a nivel municipal para emparejar oferta y demanda.</li>
+          <li contenteditable="true" class="editable lang" data-es="Programas cortos de capacitación técnico-laboral con certificados reconocidos por empresas locales." data-en="Short technical-labor training programs with certificates recognized by local companies.">Programas cortos de capacitación técnico-laboral con certificados reconocidos por empresas locales.</li>
+          <li contenteditable="true" class="editable lang" data-es="Microcréditos con acompañamiento para emprendimientos de mujeres y jóvenes." data-en="Microcredits with accompaniment for women and youth enterprises.">Microcréditos con acompañamiento para emprendimientos de mujeres y jóvenes.</li>
+        </ul>
+        <h4 class="lang" data-es="Indicadores sugeridos" data-en="Suggested indicators">Indicadores sugeridos</h4>
+        <ul>
+          <li contenteditable="true" class="editable lang" data-es="Tasa de empleo formal mensual en la comunidad (meta: +5% en 12 meses)." data-en="Monthly formal employment rate in the community (target: +5% in 12 months).">Tasa de empleo formal mensual en la comunidad (meta: +5% en 12 meses).</li>
+          <li contenteditable="true" class="editable lang" data-es="Número de microempresas sostenibles creadas con seguimiento." data-en="Number of sustainable microenterprises created with follow-up.">Número de microempresas sostenibles creadas con seguimiento.</li>
+        </ul>
+        <div class="help lang" data-es="Roles: municipios, cámaras, ONGs, cooperativas, empresas locales." data-en="Roles: municipalities, chambers, NGOs, cooperatives, local companies.">Roles: municipios, cámaras, ONGs, cooperativas, empresas locales.</div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="card" id="p2">
+      <div class="section-title">
+        <div style="display:flex;align-items:center;gap:12px">
+          <div class="pill">2</div>
+          <h3 contenteditable="true" class="editable lang" data-es="Vivienda asequible y servicios básicos" data-en="Affordable housing and basic services">Vivienda asequible y servicios básicos</h3>
+        </div>
+        <div class="meta lang" data-es="Objetivo: garantizar vivienda digna y acceso a agua, energía y saneamiento." data-en="Objective: ensure decent housing and access to water, energy and sanitation.">Objetivo: garantizar vivienda digna y acceso a agua, energía y saneamiento.</div>
+      </div>
+      <div>
+        <p contenteditable="true" class="editable lang" data-es="Descripción: La falta de vivienda estable y servicios básicos perpetúa la pobreza. En 2025 es prioritario intervenir en infraestructura, regularización de la tenencia y programas de mejoramiento de vivienda con criterios ecológicos y costo-efectivos." data-en="Description: Lack of stable housing and basic services perpetuates poverty. In 2025 it is a priority to intervene in infrastructure, regularization of tenure and housing improvement programs with ecological and cost-effective criteria.">Descripción: La falta de vivienda estable y servicios básicos perpetúa la pobreza. En 2025 es prioritario intervenir en infraestructura, regularización de la tenencia y programas de mejoramiento de vivienda con criterios ecológicos y costo-efectivos.</p>
+        <h4 class="lang" data-es="Acciones concretas" data-en="Concrete actions">Acciones concretas</h4>
+        <ul>
+          <li contenteditable="true" class="editable lang" data-es="Programas de mejora de vivienda (aislamiento, paneles solares comunitarios, sistemas de captación de agua)." data-en="Housing improvement programs (insulation, community solar panels, water harvesting systems).">Programas de mejora de vivienda (aislamiento, paneles solares comunitarios, sistemas de captación de agua).</li>
+          <li contenteditable="true" class="editable lang" data-es="Fomentar modelos de co-housing y cooperativas de vivienda para reducir costos." data-en="Promote co-housing models and housing cooperatives to reduce costs.">Fomentar modelos de co-housing y cooperativas de vivienda para reducir costos.</li>
+          <li contenteditable="true" class="editable lang" data-es="Simplificar trámites de regularización y acceso a subsidios locales." data-en="Simplify regularization procedures and access to local subsidies.">Simplificar trámites de regularización y acceso a subsidios locales.</li>
+        </ul>
+        <h4 class="lang" data-es="Indicadores sugeridos" data-en="Suggested indicators">Indicadores sugeridos</h4>
+        <ul>
+          <li contenteditable="true" class="editable lang" data-es="% de viviendas con acceso seguro a agua y saneamiento." data-en="% of households with safe access to water and sanitation.">% de viviendas con acceso seguro a agua y saneamiento.</li>
+          <li contenteditable="true" class="editable lang" data-es="Número de hogares beneficiados por mejoras de eficiencia energética." data-en="Number of households benefited by energy efficiency improvements.">Número de hogares beneficiados por mejoras de eficiencia energética.</li>
+        </ul>
+        <div class="help lang" data-es="Roles: autoridades locales, agencias de vivienda, organizaciones vecinales." data-en="Roles: local authorities, housing agencies, neighborhood organizations.">Roles: autoridades locales, agencias de vivienda, organizaciones vecinales.</div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="card" id="p3">
+      <div class="section-title">
+        <div style="display:flex;align-items:center;gap:12px">
+          <div class="pill">3</div>
+          <h3 contenteditable="true" class="editable lang" data-es="Salud, nutrición y cuidado básico" data-en="Health, nutrition and basic care">Salud, nutrición y cuidado básico</h3>
+        </div>
+        <div class="meta lang" data-es="Objetivo: reducir vulnerabilidades por enfermedades, malnutrición y falta de cuidado." data-en="Objective: reduce vulnerabilities from illnesses, malnutrition and lack of care.">Objetivo: reducir vulnerabilidades por enfermedades, malnutrición y falta de cuidado.</div>
+      </div>
+      <div>
+        <p contenteditable="true" class="editable lang" data-es="Descripción: Mejorar el acceso a servicios de salud preventiva, programas de alimentación escolar y redes de apoyo para cuidado infantil y de adultos mayores." data-en="Description: Improve access to preventive health services, school feeding programs and support networks for childcare and the elderly.">Descripción: Mejorar el acceso a servicios de salud preventiva, programas de alimentación escolar y redes de apoyo para cuidado infantil y de adultos mayores.</p>
+        <h4 class="lang" data-es="Acciones concretas" data-en="Concrete actions">Acciones concretas</h4>
+        <ul>
+          <li contenteditable="true" class="editable lang" data-es="Campañas de prevención y detección temprana (salud mental, enfermedades crónicas, vacunación)." data-en="Prevention and early detection campaigns (mental health, chronic diseases, vaccination).">Campañas de prevención y detección temprana (salud mental, enfermedades crónicas, vacunación).</li>
+          <li contenteditable="true" class="editable lang" data-es="Programas de alimentación escolar con proveedores locales y huertos comunitarios." data-en="School feeding programs with local suppliers and community gardens.">Programas de alimentación escolar con proveedores locales y huertos comunitarios.</li>
+          <li contenteditable="true" class="editable lang" data-es="Redes comunitarias de cuidado para reducir la carga de trabajo no remunerado." data-en="Community care networks to reduce unpaid care work burden.">Redes comunitarias de cuidado para reducir la carga de trabajo no remunerado.</li>
+        </ul>
+        <h4 class="lang" data-es="Indicadores sugeridos" data-en="Suggested indicators">Indicadores sugeridos</h4>
+        <ul>
+          <li contenteditable="true" class="editable lang" data-es="Reducción de desnutrición infantil o mejora en indicadores de crecimiento." data-en="Reduction in child malnutrition or improvement in growth indicators.">Reducción de desnutrición infantil o mejora en indicadores de crecimiento.</li>
+          <li contenteditable="true" class="editable lang" data-es="Cobertura de salud preventiva en la población objetivo." data-en="Preventive health coverage in the target population.">Cobertura de salud preventiva en la población objetivo.</li>
+        </ul>
+        <div class="help lang" data-es="Roles: clínicas locales, escuelas, asociaciones comunitarias y voluntariado." data-en="Roles: local clinics, schools, community associations and volunteers.">Roles: clínicas locales, escuelas, asociaciones comunitarias y voluntariado.</div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="card" id="p4">
+      <div class="section-title">
+        <div style="display:flex;align-items:center;gap:12px">
+          <div class="pill">4</div>
+          <h3 contenteditable="true" class="editable lang" data-es="Educación, formación digital y acceso a la información" data-en="Education, digital training and access to information">Educación, formación digital y acceso a la información</h3>
+        </div>
+        <div class="meta lang" data-es="Objetivo: cerrar la brecha educativa y digital para incrementar oportunidades." data-en="Objective: close the educational and digital divide to increase opportunities.">Objetivo: cerrar la brecha educativa y digital para incrementar oportunidades.</div>
+      </div>
+      <div>
+        <p contenteditable="true" class="editable lang" data-es="Descripción: En 2025 el acceso a habilidades digitales y educación técnica es esencial. Priorizar alfabetización digital, formación técnica, y programas de mentoría que conecten jóvenes con empleo." data-en="Description: In 2025 access to digital skills and technical education is essential. Prioritize digital literacy, technical training, and mentoring programs that connect young people with employment.">Descripción: En 2025 el acceso a habilidades digitales y educación técnica es esencial. Priorizar alfabetización digital, formación técnica, y programas de mentoría que conecten jóvenes con empleo.</p>
+        <h4 class="lang" data-es="Acciones concretas" data-en="Concrete actions">Acciones concretas</h4>
+        <ul>
+          <li contenteditable="true" class="editable lang" data-es="Puntos de acceso digital comunitario con cursos gratuitos y asesoría para trámites en línea." data-en="Community digital access points with free courses and assistance for online procedures.">Puntos de acceso digital comunitario con cursos gratuitos y asesoría para trámites en línea.</li>
+          <li contenteditable="true" class="editable lang" data-es="Programas de mentoría y pasantías con empresas tecnológicas y pymes locales." data-en="Mentoring and internship programs with tech companies and local SMEs.">Programas de mentoría y pasantías con empresas tecnológicas y pymes locales.</li>
+          <li contenteditable="true" class="editable lang" data-es="Formación en habilidades blandas (finanzas personales, liderazgo, emprendimiento)." data-en="Training in soft skills (personal finance, leadership, entrepreneurship).">Formación en habilidades blandas (finanzas personales, liderazgo, emprendimiento).</li>
+        </ul>
+        <h4 class="lang" data-es="Indicadores sugeridos" data-en="Suggested indicators">Indicadores sugeridos</h4>
+        <ul>
+          <li contenteditable="true" class="editable lang" data-es="% de hogares con acceso básico a internet y capacitaciones realizadas." data-en="% of households with basic internet access and trainings delivered.">% de hogares con acceso básico a internet y capacitaciones realizadas.</li>
+          <li contenteditable="true" class="editable lang" data-es="Tasa de colocación laboral entre egresados de programas locales." data-en="Employment placement rate among graduates of local programs.">Tasa de colocación laboral entre egresados de programas locales.</li>
+        </ul>
+        <div class="help lang" data-es="Roles: escuelas, bibliotecas, empresas tecnológicas, universidades y voluntarios." data-en="Roles: schools, libraries, tech companies, universities and volunteers.">Roles: escuelas, bibliotecas, empresas tecnológicas, universidades y voluntarios.</div>
+      </div>
+    </section>
+
+   <!-- SECTION 5 -->
+    <section class="card" id="p5">
+      <div class="section-title">
+        <div style="display:flex;align-items:center;gap:12px">
+          <div class="pill">5</div>
+          <h3 contenteditable="true" class="editable lang" data-es="Protección social, gobernanza local y economía sostenible" data-en="Social protection, local governance and sustainable economy">Protección social, gobernanza local y economía sostenible</h3>
+        </div>
+        <div class="meta lang" data-es="Objetivo: fortalecer redes de protección y modelos económicos resilientes." data-en="Objective: strengthen protection networks and resilient economic models.">Objetivo: fortalecer redes de protección y modelos económicos resilientes.</div>
+      </div>
+      <div>
+        <p contenteditable="true" class="editable lang" data-es="Descripción: Políticas de protección social (transferencias focalizadas, seguros comunitarios), gobernanza participativa y proyectos económicos que integren sostenibilidad ambiental y creación de valor local." data-en="Description: Social protection policies (targeted transfers, community insurance), participatory governance and economic projects that integrate environmental sustainability and local value creation.">Descripción: Políticas de protección social (transferencias focalizadas, seguros comunitarios), gobernanza participativa y proyectos económicos que integren sostenibilidad ambiental y creación de valor local.</p>
+        <h4 class="lang" data-es="Acciones concretas" data-en="Concrete actions">Acciones concretas</h4>
+        <ul>
+          <li contenteditable="true" class="editable lang" data-es="Diseño de redes de protección social con participación comunitaria para asegurar que las ayudas lleguen a quienes más lo necesitan." data-en="Design social protection networks with community participation to ensure aid reaches those who need it most.">Diseño de redes de protección social con participación comunitaria para asegurar que las ayudas lleguen a quienes más lo necesitan.</li>
+          <li contenteditable="true" class="editable lang" data-es="Fomentar emprendimientos verdes: reciclaje, economía circular, agroecología con valor agregado." data-en="Promote green enterprises: recycling, circular economy, agroecology with added value.">Fomentar emprendimientos verdes: reciclaje, economía circular, agroecología con valor agregado.</li>
+          <li contenteditable="true" class="editable lang" data-es="Transparencia y seguimiento participativo de los recursos destinados a programas anti-pobreza." data-en="Transparency and participatory monitoring of resources allocated to anti-poverty programs.">Transparencia y seguimiento participativo de los recursos destinados a programas anti-pobreza.</li>
+        </ul>
+        <h4 class="lang" data-es="Indicadores sugeridos" data-en="Suggested indicators">Indicadores sugeridos</h4>
+        <ul>
+          <li contenteditable="true" class="editable lang" data-es="Cobertura de programas sociales y satisfacción de beneficiarios." data-en="Coverage of social programs and beneficiary satisfaction.">Cobertura de programas sociales y satisfacción de beneficiarios.</li>
+          <li contenteditable="true" class="editable lang" data-es="Número de iniciativas económicas locales que incorporan prácticas sostenibles." data-en="Number of local economic initiatives that incorporate sustainable practices.">Número de iniciativas económicas locales que incorporan prácticas sostenibles.</li>
+        </ul>
+        <div class="help lang" data-es="Roles: gobiernos locales, auditorías sociales, sociedad civil y donantes." data-en="Roles: local governments, social audits, civil society and donors.">Roles: gobiernos locales, auditorías sociales, sociedad civil y donantes.</div>
+      </div>
+    </section>
+
+  </main>
+
+  <aside class="card">
+    <h3 contenteditable="true" class="editable lang" data-es="Guía rápida y recursos" data-en="Quick guide and resources">Guía rápida y recursos</h3>
+    <p contenteditable="true" class="editable lang" data-es="Usa este panel para anotar recursos locales, contactos, cronograma y notas de implementación. Todo el texto es editable; cuando termines puedes descargar la página con tus cambios." data-en="Use this panel to note local resources, contacts, timeline and implementation notes. All text is editable; when you finish you can download the page with your changes.">Usa este panel para anotar recursos locales, contactos, cronograma y notas de implementación. Todo el texto es editable; cuando termines puedes descargar la página con tus cambios.</p>
+    <h4 class="lang" data-es="Checklist inicial" data-en="Initial checklist">Checklist inicial</h4>
+    <ul>
+      <li contenteditable="true" class="editable lang" data-es="Reunir actores clave: autoridades, ONGs, empresas y líderes comunitarios." data-en="Gather key actors: authorities, NGOs, companies and community leaders.">Reunir actores clave: autoridades, ONGs, empresas y líderes comunitarios.</li>
+      <li contenteditable="true" class="editable lang" data-es="Priorizar 1 o 2 acciones por sección para un piloto de 6-9 meses." data-en="Prioritize 1 or 2 actions per section for a 6-9 month pilot.">Priorizar 1 o 2 acciones por sección para un piloto de 6-9 meses.</li>
+      <li contenteditable="true" class="editable lang" data-es="Definir indicadores y responsables de monitoreo." data-en="Define indicators and monitoring responsibilities.">Definir indicadores y responsables de monitoreo.</li>
+    </ul>
+    
+  </aside>
+</div>
+
+
+
+  </div>  <script>
+    // Simple edit-mode toggler
+    const toggle = document.getElementById('toggle-edit');
+    let editMode = false;
+    function setEditable(v){
+      document.querySelectorAll('.editable').forEach(el=>{
+        el.contentEditable = v;
+        if(v) el.classList.add('editing'); else el.classList.remove('editing');
+      });
+      if(toggle) toggle.textContent = v ? 'Desactivar edición' : 'Activar edición';
+      editMode = v;
+    }
+    if(toggle){
+      toggle.addEventListener('click', ()=> setEditable(!editMode));
+    }
+
+    // Download current HTML
+    const downloadBtn = document.getElementById('download');
+    if(downloadBtn){
+      downloadBtn.addEventListener('click', ()=>{
+        // Build a minimal HTML for download that preserves current innerHTML
+        const dochtml = `<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>${document.getElementById('site-title').innerText}</title>\n<style>body{font-family:Inter,Arial; padding:20px; background:#f6f7fb; color:#0f172a}</style>\n</head>\n<body>\n${document.querySelector('.container').innerHTML}\n</body>\n</html>`;const blob = new Blob([dochtml], {type: 'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = (document.getElementById('site-title').innerText || 'pagina') + '.html';
+      document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+      });
+    }
+
+    // Print (preserva tus ids existentes)
+    const printBtns = document.querySelectorAll('#print, #print-hero');
+    printBtns.forEach(b=> b.addEventListener('click', ()=> window.print()));
+
+    // Focus first point (preserva tu id)
+    const focusFirst = document.getElementById('focus-first');
+    if(focusFirst){
+      focusFirst.addEventListener('click', ()=> document.getElementById('p1').scrollIntoView({behavior:'smooth'}));
+    }
+
+    // Make content editable on click for individual items
+    document.querySelectorAll('.editable').forEach(el=>{
+      el.addEventListener('click', ()=>{
+        if(!editMode){
+          setEditable(true);
+        }
+      });
+    });
+
+    // Accessibility: ensure headings exist
+    if(!document.querySelector('h1')){
+      const h = document.createElement('h1'); h.textContent = 'Un mundo sin pobreza'; document.body.prepend(h);
+    }
+
+    /*==== TRADUCCIÓN ES ↔ EN ====*/
+    let currentLang = "es";
+    const langBtn = document.getElementById("lang-btn");
+    if(langBtn){
+      langBtn.addEventListener("click", () => {
+        currentLang = currentLang === "es" ? "en" : "es";
+        langBtn.textContent = currentLang === "es" ? "EN" : "ES";
+        document.querySelectorAll(".lang").forEach(el => {
+          const t = el.getAttribute("data-" + currentLang);
+          if (t !== null && t !== undefined) el.textContent = t;
+        });
+      });
+    }
+
+  </script>
+</body>
+</html>
